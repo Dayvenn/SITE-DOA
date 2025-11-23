@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doação | Conexão Solidária</title>
+
+    
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <style>
+       
+
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #f2f2f2, #d9e4f5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        #container {
+            width: 400px;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            padding: 30px 25px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #4b3f72;
+            margin-bottom: 20px;
+        }
+
+        .box-account form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, select {
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            outline: none;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        input:focus, select:focus {
+            border-color: #4b3f72;
+            box-shadow: 0 0 5px rgba(75,63,114,0.5);
+        }
+
+        button {
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #6a5acd, #8a7edb);
+            color: #fff;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .check {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 13px;
+            color: #555;
+        }
+
+        #bubble {
+            cursor: pointer;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #6a5acd;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        #bubble img {
+            width: 25px;
+        }
+
+        @media (max-width: 450px) {
+            #container {
+                width: 90%;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>Faça sua Doação</h1>
+        <div class="box-account">
+            <form id="doacaoForm">
+                <input type="text" id="titulo" name="titulo" placeholder="Título da doação" required>
+                <input type="text" id="descricao" name="descricao" placeholder="Descrição do item" required>
+                <input type="number" id="quantidade" name="quantidade" placeholder="Quantidade" min="1" required>
+                <select id="tipo" name="tipo" required>
+                    <option value="">Tipo de item</option>
+                    <option value="alimento">Alimento</option>
+                    <option value="roupa">Roupa</option>
+                    <option value="brinquedo">Brinquedo</option>
+                    <option value="outros">Outros</option>
+                </select>
+                <div class="check">
+                    <input type="checkbox" id="termoDoacao" required>
+                    <label for="termoDoacao">Concordo com as regras de doação</label>
+                </div>
+                <button type="submit">Enviar Doação</button>
+            </form>
+        </div>
+    </div>
+
+    <a href="index.html">
+        <div id="bubble">
+            <img src="img/user.png" alt="voltar">
+        </div>
+    </a>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

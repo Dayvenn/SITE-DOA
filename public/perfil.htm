@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfil</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+</style>
+
+</head>
+<body>
+
+<!-- INFO SUPERIOR ESQUERDA -->
+<div class="user-info" id="userMenuBtn">
+  <img id="perfilMiniFoto">
+  <h2 id="perfilMiniNome">Usuário</h2>
+</div>
+
+<!-- DROPDOWN -->
+<div class="dropdown-menu" id="userDropdown">
+  <button onclick="window.location.href='home.htm'">Home</button>
+  <button onclick="window.location.href='historico.htm'">Histórico</button>
+  <button onclick="logout()">Sair</button>
+</div>
+
+<!-- CONTEÚDO CENTRAL -->
+<main class="container">
+  <div class="perfil-card">
+    
+    <div class="perfil-avatar" id="perfilAvatar">U</div>
+
+    <h1 id="perfilNome">Carregando...</h1>
+    <p><strong>Email:</strong> <span id="perfilEmail"></span></p>
+    <p><strong>ID:</strong> <span id="perfilId"></span></p>
+    <p><strong>Tipo:</strong> <span id="perfilTipo"></span></p>
+
+    <button class="btn-voltar" onclick="window.location.href='home.htm'">
+      Voltar
+    </button>
+  </div>
+</main>
+
+<script src="js/perfil.js"></script>
+
+
+
+</body>
+</html>

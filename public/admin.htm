@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Histórico de Doações</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Nome do usuário e menu -->
+  <div class="user-info" id="userMenuBtn">
+    <img src="img/usuario.png" alt="Usuário">
+    <h2 id="userName">Usuário</h2>
+    <div class="dropdown-menu" id="userDropdown">
+      <button onclick="irPerfil()">👤 Perfil</button>
+      <button onclick="irHistorico()">📄 Histórico</button>
+    </div>
+  </div>
+  <button class="logout" id="logoutBtn">Sair</button>
+
+  <!-- Título do histórico -->
+  <h1 id="historicoTitulo"> Histórico de Doações</h1>
+
+  <!-- Lista de doações -->
+  <div id="listaHistorico"></div>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+
+</html>

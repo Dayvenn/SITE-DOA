@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar conta | Conexão Solidária</title>
+
+
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <div id="container">
+
+        <!-- Banner lateral -->
+        <div class="banner">
+            <img src="img/login.png" alt="imagem-login">
+        </div>
+
+
+        <div class="box-login">
+            <h1><br>Crie a sua conta!</h1>
+
+            <div class="box-account">
+                <h2>Informe seus dados</h2>
+
+
+                <form id="cadastroForm">
+                    <input type="text" name="nome" id="nome" placeholder="Nome" required>
+                    <input type="email" name="email" id="email" placeholder="E-mail" required>
+                    <input type="password" name="senha" id="senha" placeholder="senha" required>
+
+                    <div class="check">
+                        <input type="checkbox" name="termo" id="termo" required>
+                        <label for="termo">Li e aceito os termos</label>
+                    </div>
+
+                    <button type="submit" id="btnCadastro">Criar conta</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <a href="index.html">
+        <div id="bubble">
+            <img src="img/user.png" alt="icone-usuário" title="fazer-login">
+        </div>
+    </a>
+
+
+   <script type="module" src="js/script.js"></script>
+
+
+</body>
+</html>
